@@ -1,4 +1,4 @@
-# 🤖 AgentAI Platform
+# AgentAI Platform
 
 > **Build, deploy and share AI agents for any business use case.**
 
@@ -6,21 +6,21 @@ AgentAI is an open-source platform that lets you create powerful AI agents power
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 🛠️ **Agent Builder** | Create custom AI agents with system prompts, tools, and model settings |
-| 💬 **Real-time Chat** | Conversational interface with full message history |
-| 🧰 **Built-in Tools** | Web search, calculator, text analyzer, JSON formatter |
-| 🏪 **Marketplace** | Browse, clone and reuse public agents |
-| 🔐 **Auth System** | JWT-based authentication with role support |
-| 🐳 **Docker Ready** | One-command deployment with Docker Compose |
-| ⚡ **Agent Loop** | Automatic think → tool call → observe → respond cycle |
+| **Agent Builder** | Create custom AI agents with system prompts, tools, and model settings |
+| **Real-time Chat** | Conversational interface with full message history |
+| **Built-in Tools** | Web search, calculator, text analyzer, JSON formatter |
+| **Marketplace** | Browse, clone and reuse public agents |
+| **Auth System** | JWT-based authentication with role support |
+| **Docker Ready** | One-command deployment with Docker Compose |
+| **Agent Loop** | Automatic think → tool call → observe → respond cycle |
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ### Prerequisites
 - Python 3.11+
@@ -77,7 +77,7 @@ npm run dev
 
 ---
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 agentai-platform/
@@ -101,7 +101,7 @@ agentai-platform/
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 Full interactive docs at: `http://localhost:8000/api/docs`
 
@@ -121,7 +121,7 @@ Full interactive docs at: `http://localhost:8000/api/docs`
 
 ---
 
-## 🧰 Available Agent Tools
+## Available Agent Tools
 
 | Tool | Description |
 |---|---|
@@ -134,7 +134,7 @@ To add a custom tool: add its definition to `AVAILABLE_TOOLS` and its executor t
 
 ---
 
-## 🌍 Roadmap
+## Roadmap
 
 - [ ] Voice input/output support
 - [ ] WhatsApp Business integration
@@ -147,7 +147,7 @@ To add a custom tool: add its definition to `AVAILABLE_TOOLS` and its executor t
 
 ---
 
-## 🤝 Contributing
+## Contributing
 
 1. Fork the repo
 2. Create a feature branch (`git checkout -b feature/my-feature`)
@@ -156,13 +156,12 @@ To add a custom tool: add its definition to `AVAILABLE_TOOLS` and its executor t
 
 ---
 
-## 📄 License
+## License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 📬 Contact
+## Contact
 
-Built with ❤️ by the AgentAI team.  
-Questions? Open an issue or email `hello@agentai.io`
+Questions? Open an issue or email `djagouboris@gmail.com`
